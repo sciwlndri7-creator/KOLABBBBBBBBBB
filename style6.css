@@ -1,0 +1,502 @@
+/* ===========================
+   CSS VARIABLES & RESET
+   =========================== */
+*, *::before, *::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --bg-main: #0a0c1a;
+  --bg-card: #0f1229;
+  --bg-card-border: #1e2248;
+  --purple: #8b5cf6;
+  --purple-light: #a78bfa;
+  --blue: #3b82f6;
+  --blue-light: #60a5fa;
+  --teal: #06b6d4;
+  --teal-light: #22d3ee;
+  --pink: #ec4899;
+  --pink-light: #f472b6;
+  --text-white: #ffffff;
+  --text-gray: #c8cce8;
+  --text-dim: #8890b8;
+  --accent-line: #6d28d9;
+  --glow-purple: rgba(139, 92, 246, 0.15);
+  --glow-blue: rgba(59, 130, 246, 0.15);
+  --glow-teal: rgba(6, 182, 212, 0.15);
+  --glow-pink: rgba(236, 72, 153, 0.15);
+}
+
+body {
+  background-color: var(--bg-main);
+  font-family: 'Exo 2', sans-serif;
+  color: var(--text-white);
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+/* ===========================
+   WRAPPER
+   =========================== */
+.wrapper {
+  max-width: 480px;
+  margin: 0 auto;
+  min-height: 100vh;
+  background: linear-gradient(175deg, #0d0f22 0%, #080a18 40%, #0a0c1e 100%);
+  position: relative;
+  overflow: hidden;
+}
+
+/* Background decorative blobs */
+.wrapper::before {
+  content: '';
+  position: absolute;
+  top: -60px;
+  right: -60px;
+  width: 260px;
+  height: 260px;
+  background: radial-gradient(circle, rgba(99,40,200,0.18) 0%, transparent 70%);
+  border-radius: 50%;
+  z-index: 0;
+  pointer-events: none;
+}
+
+.wrapper::after {
+  content: '';
+  position: absolute;
+  bottom: 100px;
+  left: -80px;
+  width: 300px;
+  height: 300px;
+  background: radial-gradient(circle, rgba(30,80,200,0.12) 0%, transparent 70%);
+  border-radius: 50%;
+  z-index: 0;
+  pointer-events: none;
+}
+
+/* ===========================
+   HEADER
+   =========================== */
+.header {
+  position: relative;
+  z-index: 1;
+  padding: 32px 24px 0 24px;
+}
+
+.header-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 8px;
+}
+
+/* Code Icon </> */
+.code-icon {
+  font-family: 'Rajdhani', sans-serif;
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: var(--purple-light);
+  letter-spacing: 0.05em;
+  text-shadow: 0 0 14px rgba(139,92,246,0.6);
+}
+
+/* Monitor Icon */
+.monitor-icon {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 120px;
+}
+
+.monitor-screen {
+  width: 118px;
+  height: 88px;
+  background: linear-gradient(135deg, #181c3a 60%, #1a2050);
+  border: 2px solid var(--purple);
+  border-radius: 8px;
+  padding: 10px 10px 8px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  box-shadow: 0 0 18px rgba(139,92,246,0.3), inset 0 0 10px rgba(139,92,246,0.08);
+  position: relative;
+}
+
+/* Three dots at top of monitor */
+.monitor-screen::before {
+  content: '';
+  position: absolute;
+  top: 6px;
+  left: 8px;
+  width: 5px; height: 5px;
+  border-radius: 50%;
+  background: var(--purple);
+  box-shadow: 9px 0 0 var(--purple), 18px 0 0 var(--purple);
+}
+
+.screen-img {
+  width: 100%;
+  height: 32px;
+  background: linear-gradient(135deg, #2a2060 0%, #1a3060 100%);
+  border-radius: 3px;
+  border: 1.5px solid rgba(139,92,246,0.4);
+  position: relative;
+  overflow: hidden;
+  margin-top: 8px;
+}
+
+/* Mountain shape in screen image */
+.screen-img::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 10px;
+  width: 0; height: 0;
+  border-left: 14px solid transparent;
+  border-right: 14px solid transparent;
+  border-bottom: 18px solid rgba(139,92,246,0.5);
+}
+
+.screen-img::before {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 22px;
+  width: 0; height: 0;
+  border-left: 10px solid transparent;
+  border-right: 10px solid transparent;
+  border-bottom: 13px solid rgba(109,40,217,0.7);
+}
+
+.screen-lines {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.screen-lines span {
+  display: block;
+  height: 2.5px;
+  border-radius: 2px;
+  background: rgba(139,92,246,0.45);
+}
+
+.screen-lines span:nth-child(1) { width: 90%; }
+.screen-lines span:nth-child(2) { width: 70%; }
+.screen-lines span:nth-child(3) { width: 50%; }
+
+.screen-bottom-row {
+  display: flex;
+  gap: 6px;
+  align-items: center;
+}
+
+.screen-box {
+  width: 22px;
+  height: 18px;
+  border: 1.5px solid rgba(139,92,246,0.5);
+  border-radius: 2px;
+  background: rgba(139,92,246,0.1);
+  flex-shrink: 0;
+}
+
+.screen-mini-lines {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  flex: 1;
+}
+
+.screen-mini-lines span {
+  display: block;
+  height: 2.5px;
+  border-radius: 2px;
+  background: rgba(139,92,246,0.35);
+}
+
+.screen-mini-lines span:nth-child(1) { width: 100%; }
+.screen-mini-lines span:nth-child(2) { width: 70%; }
+
+.monitor-stand {
+  width: 14px;
+  height: 10px;
+  background: linear-gradient(to bottom, #7c3aed, #4c1d95);
+  clip-path: polygon(20% 0%, 80% 0%, 100% 100%, 0% 100%);
+}
+
+.monitor-base {
+  width: 60px;
+  height: 6px;
+  background: linear-gradient(to right, #4c1d95, #7c3aed, #4c1d95);
+  border-radius: 3px;
+}
+
+/* Header Title */
+.header-title {
+  margin-top: 12px;
+}
+
+.header-title h1 {
+  font-family: 'Rajdhani', sans-serif;
+  font-size: 2.35rem;
+  font-weight: 700;
+  color: var(--text-white);
+  letter-spacing: 0.04em;
+  line-height: 1.05;
+  text-shadow: 0 0 30px rgba(255,255,255,0.1);
+}
+
+.header-title h2 {
+  font-family: 'Rajdhani', sans-serif;
+  font-size: 2.35rem;
+  font-weight: 700;
+  background: linear-gradient(90deg, #8b5cf6 0%, #06b6d4 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  letter-spacing: 0.04em;
+  line-height: 1.05;
+}
+
+.header-divider {
+  width: 100%;
+  height: 2px;
+  background: linear-gradient(90deg, #8b5cf6 0%, transparent 100%);
+  margin-top: 10px;
+  border-radius: 2px;
+}
+
+/* ===========================
+   CARDS SECTION
+   =========================== */
+.cards {
+  position: relative;
+  z-index: 1;
+  padding: 20px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+/* ===========================
+   CARD
+   =========================== */
+.card {
+  background: var(--bg-card);
+  border: 1.5px solid var(--bg-card-border);
+  border-radius: 14px;
+  padding: 18px 16px;
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  position: relative;
+  overflow: hidden;
+  transition: border-color 0.3s;
+}
+
+/* Subtle inner glow */
+.card::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: 14px;
+  background: linear-gradient(135deg, rgba(255,255,255,0.02) 0%, transparent 60%);
+  pointer-events: none;
+}
+
+/* Left accent line */
+.card::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 20%;
+  bottom: 20%;
+  width: 2.5px;
+  border-radius: 2px;
+}
+
+/* Intro card - purple accent */
+.card:nth-child(1)::after { background: var(--purple); }
+.card:nth-child(2)::after { background: var(--blue); }
+.card:nth-child(3)::after { background: var(--teal); }
+.card:nth-child(4)::after { background: var(--pink); }
+
+/* ===========================
+   CARD ICON
+   =========================== */
+.card-icon {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  min-width: 72px;
+  flex-shrink: 0;
+}
+
+/* For intro card (no label), center vertically */
+.card:nth-child(1) .card-icon {
+  justify-content: center;
+  align-self: center;
+}
+
+.icon-circle {
+  width: 62px;
+  height: 62px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.icon-circle svg {
+  width: 34px;
+  height: 34px;
+}
+
+/* Purple icon */
+.icon-circle.purple {
+  background: radial-gradient(circle at 35% 35%, #2d1a6e 0%, #18124a 100%);
+  border: 2px solid rgba(139,92,246,0.5);
+  box-shadow: 0 0 20px rgba(139,92,246,0.3);
+}
+
+/* Blue icon */
+.icon-circle.blue {
+  background: radial-gradient(circle at 35% 35%, #1a3060 0%, #0f1c40 100%);
+  border: 2px solid rgba(59,130,246,0.5);
+  box-shadow: 0 0 20px rgba(59,130,246,0.3);
+}
+
+/* Teal icon */
+.icon-circle.teal {
+  background: radial-gradient(circle at 35% 35%, #0e3040 0%, #081e28 100%);
+  border: 2px solid rgba(6,182,212,0.5);
+  box-shadow: 0 0 20px rgba(6,182,212,0.3);
+}
+
+/* Pink icon */
+.icon-circle.pink {
+  background: radial-gradient(circle at 35% 35%, #50123a 0%, #2d0820 100%);
+  border: 2px solid rgba(236,72,153,0.5);
+  box-shadow: 0 0 20px rgba(236,72,153,0.3);
+}
+
+/* Icon label text */
+.icon-label {
+  font-family: 'Exo 2', sans-serif;
+  font-size: 0.62rem;
+  font-weight: 700;
+  text-align: center;
+  letter-spacing: 0.06em;
+  line-height: 1.3;
+}
+
+/* Label colors matching cards */
+.card:nth-child(2) .icon-label { color: var(--blue-light); }
+.card:nth-child(3) .icon-label { color: var(--teal-light); }
+.card:nth-child(4) .icon-label { color: var(--pink-light); }
+
+/* ===========================
+   CARD CONTENT
+   =========================== */
+.card-content {
+  flex: 1;
+  border-left: 1.5px solid var(--bg-card-border);
+  padding-left: 16px;
+}
+
+.card-content p {
+  font-size: 0.82rem;
+  line-height: 1.7;
+  color: var(--text-gray);
+  font-weight: 400;
+}
+
+/* ===========================
+   FOOTER
+   =========================== */
+.footer {
+  position: relative;
+  z-index: 1;
+  padding: 0 24px 30px;
+}
+
+/* Decorative dots */
+.footer-divider {
+  display: flex;
+  justify-content: flex-start;
+  margin-bottom: 16px;
+  position: relative;
+  height: 10px;
+}
+
+.footer-divider::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 100%;
+  height: 2px;
+  background: linear-gradient(90deg, rgba(109,40,217,0.6) 0%, transparent 100%);
+}
+
+/* Dot pattern similar to original */
+.footer-divider::after {
+  content: '• • • • • • • • •';
+  position: absolute;
+  left: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 0.5rem;
+  letter-spacing: 6px;
+  color: rgba(109,40,217,0.5);
+}
+
+.footer-info {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 8px;
+}
+
+.footer-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--text-dim);
+  font-size: 0.85rem;
+  font-weight: 500;
+}
+
+.footer-icon {
+  width: 20px;
+  height: 20px;
+  flex-shrink: 0;
+}
+
+/* ===========================
+   RESPONSIVE
+   =========================== */
+@media (max-width: 360px) {
+  .header-title h1,
+  .header-title h2 {
+    font-size: 1.9rem;
+  }
+
+  .card-content p {
+    font-size: 0.78rem;
+  }
+
+  .icon-circle {
+    width: 52px;
+    height: 52px;
+  }
+
+  .card-icon {
+    min-width: 60px;
+  }
+}

@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Beauty - Your Beauty Destination</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"/>
+</head>
+<body>
+
+  <!-- TOP BAR -->
+  <div class="topbar">
+    <span>Same Store Buy Over RM40 Orders Today</span>
+    <div class="topbar-right">
+      <a href="#">Questions? FAQ</a>
+      <a href="#">Sign In &amp; Sign Up</a>
+    </div>
+  </div>
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <div class="logo">
+        <span class="logo-main">BEAUTY-</span>
+        <span class="logo-sub">YOUR BEAUTY</span>
+      </div>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#" class="active">Night All</a></li>
+        <li><a href="#featured">Same Face</a></li>
+        <li><a href="#sale">Skincare</a></li>
+        <li><a href="#categories">Makeup</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="icon-btn" aria-label="Account"><i class="fa fa-user"></i></button>
+        <button class="btn-cta" onclick="alert('Shop Now!')">GOYA NOW</button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO SECTION -->
+  <section class="hero">
+    <!-- id=29 = pink/makeup themed on picsum -->
+    <img
+      src="https://images.unsplash.com/photo-1596462502278-27bfdc403348?w=1400&q=80&fit=crop"
+      onerror="this.onerror=null;this.src='https://picsum.photos/seed/beauty/1400/560';"
+      alt="Beauty products" class="hero-bg" />
+    <div class="hero-gradient-overlay"></div>
+    <div class="hero-content">
+      <p class="hero-tag">✦ New Collection</p>
+      <h1 class="hero-title">Glow like<br>never before!</h1>
+      <button class="btn-hero" onclick="alert('Shop Now!')">SHOP NOW</button>
+    </div>
+  </section>
+
+  <!-- FEATURED PRODUCTS -->
+  <section class="featured" id="featured">
+    <h2 class="section-title">Featured Product</h2>
+    <div class="product-grid">
+
+      <!-- Lipstick — picsum seed for consistent same image -->
+      <div class="product-card">
+        <div class="product-img-wrap">
+          <button class="wishlist-btn" aria-label="Wishlist"><i class="fa fa-heart"></i></button>
+          <img
+            src="https://images.pexels.com/photos/36650872/pexels-photo-36650872.jpeg"
+            onerror="this.onerror=null;this.src='https://picsum.photos/seed/lipstick/400/220';"
+            alt="Lipsticks" />
+        </div>
+        <p class="product-cat">LIPSTICKS</p>
+        <p class="product-sub">Shop Make up</p>
+      </div>
+
+      <!-- Foundation -->
+      <div class="product-card">
+        <div class="product-img-wrap">
+          <button class="wishlist-btn" aria-label="Wishlist"><i class="fa fa-heart"></i></button>
+          <img
+            src="https://images.pexels.com/photos/30979444/pexels-photo-30979444.jpeg"
+            onerror="this.onerror=null;this.src='https://picsum.photos/seed/foundation/400/220';"
+            alt="Foundation" />
+        </div>
+        <p class="product-cat">FOUNDATION</p>
+        <p class="product-sub">Shop Make up</p>
+      </div>
+
+      <!-- Mascara -->
+      <div class="product-card">
+        <div class="product-img-wrap">
+          <button class="wishlist-btn" aria-label="Wishlist"><i class="fa fa-heart"></i></button>
+          <img
+            src="https://images.unsplash.com/photo-1512496015851-a90fb38ba796?w=400&q=80&fit=crop"
+            onerror="this.onerror=null;this.src='https://picsum.photos/seed/mascara/400/220';"
+            alt="Mascara" />
+        </div>
+        <p class="product-cat">MASCARA MUSES</p>
+        <p class="product-sub">Shop Make up</p>
+      </div>
+
+      <!-- Face Powder -->
+      <div class="product-card">
+        <div class="product-img-wrap">
+          <button class="wishlist-btn" aria-label="Wishlist"><i class="fa fa-heart"></i></button>
+          <img
+            src="https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?w=400&q=80&fit=crop"
+            onerror="this.onerror=null;this.src='https://picsum.photos/seed/powder/400/220';"
+            alt="Face Aces" />
+        </div>
+        <p class="product-cat">FACE ACES</p>
+        <p class="product-sub">Shop Make up</p>
+      </div>
+
+      <!-- Skin Care Model -->
+      <div class="product-card">
+        <div class="product-img-wrap">
+          <button class="wishlist-btn" aria-label="Wishlist"><i class="fa fa-heart"></i></button>
+          <img
+            src="https://images.unsplash.com/photo-1616683693504-3ea7e9ad6fec?w=400&q=80&fit=crop"
+            onerror="this.onerror=null;this.src='https://picsum.photos/seed/skincare/400/220';"
+            alt="Skin Care" />
+        </div>
+        <p class="product-cat">SKIN CARE</p>
+        <p class="product-sub">Shop Make up</p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- SALE BANNER -->
+  <section class="sale-banner" id="sale">
+    <div class="sale-text">
+      <h2 class="sale-title">Spring Beauty Sale<br><span>Up to 40% Off</span></h2>
+      <p class="sale-desc">Score maximum beauty discounts this limited season Sunday. Exclusive finds, exciting discoveries and unbeatable perks from top beauty brands.</p>
+      <div class="sale-stars">★★★★<span>★</span> 4.9/5 · 1000+ Reviews</div>
+      <div class="sale-btns">
+        <button class="btn-sale-primary" onclick="alert('Shop Now!')">SHOP NOW</button>
+        <button class="btn-sale-secondary" onclick="alert('Find Beauty Brands!')">FIND BEAUTY BRANDS</button>
+      </div>
+    </div>
+    <div class="sale-img-wrap">
+      <img
+        src="https://images.unsplash.com/photo-1571781926291-c477ebfd024b?w=600&q=80&fit=crop"
+        onerror="this.onerror=null;this.src='https://picsum.photos/seed/salebeauty/600/320';"
+        alt="Sale Products" class="sale-img" />
+    </div>
+  </section>
+
+  <!-- CATEGORIES SECTION -->
+  <section class="categories" id="categories">
+
+    <div class="cat-card">
+      <div class="cat-img-wrap">
+        <img
+          src="https://images.unsplash.com/photo-1604654894610-df63bc536371?w=600&q=80&fit=crop"
+          onerror="this.onerror=null;this.src='https://picsum.photos/seed/nailcat/600/220';"
+          alt="Nail Cosmetics" />
+      </div>
+      <div class="cat-info">
+        <span class="cat-badge">SKINCARE</span>
+        <h3>Nail Cosmetics</h3>
+        <p>Discover premium beauty products trusted by millions of women seeking radiant skin &amp; colour cosmetics</p>
+        <a href="#" class="cat-link">shop now at Skincare Beauty →</a>
+      </div>
+    </div>
+
+    <div class="cat-card">
+      <div class="cat-img-wrap">
+        <img
+          src="https://images.unsplash.com/photo-1559056199-641a0ac8b55e?w=600&q=80&fit=crop"
+          onerror="this.onerror=null;this.src='https://picsum.photos/seed/pinkcat/600/220';"
+          alt="Nail Cosmetics Pink" />
+      </div>
+      <div class="cat-info">
+        <span class="cat-badge">SKINCARE</span>
+        <h3>Nail Cosmetics</h3>
+        <p>Discover premium beauty products trusted by millions of women seeking radiant skin &amp; colour cosmetics</p>
+        <a href="#" class="cat-link">shop now at Skincare Beauty →</a>
+      </div>
+    </div>
+
+    <div class="cat-card">
+      <div class="cat-img-wrap">
+        <img
+          src="https://images.unsplash.com/photo-1516975080664-ed2fc6a32937?w=600&q=80&fit=crop"
+          onerror="this.onerror=null;this.src='https://picsum.photos/seed/beautycat/600/220';"
+          alt="Beauty Cosmetics" />
+      </div>
+      <div class="cat-info">
+        <span class="cat-badge">SKINCARE</span>
+        <h3>Beauty Cosmetics</h3>
+        <p>Discover premium beauty products trusted by millions of women seeking radiant skin &amp; colour cosmetics</p>
+        <a href="#" class="cat-link">shop now at Skincare Beauty →</a>
+      </div>
+    </div>
+
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-col">
+        <i class="fab fa-instagram footer-icon"></i>
+        <div>
+          <p class="footer-label">SKINCARE</p>
+          <p class="footer-val">Instagram News</p>
+        </div>
+      </div>
+      <div class="footer-col">
+        <i class="fab fa-facebook footer-icon"></i>
+        <div>
+          <p class="footer-label">SKINCARE</p>
+          <p class="footer-val">Modern Beauty</p>
+        </div>
+      </div>
+      <div class="footer-col">
+        <i class="fab fa-twitter footer-icon"></i>
+        <div>
+          <p class="footer-label">530</p>
+          <p class="footer-val">Following</p>
+        </div>
+      </div>
+      <div class="footer-socials">
+        <a href="#" class="soc-btn" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+        <a href="#" class="soc-btn" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+        <a href="#" class="soc-btn" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+        <a href="#" class="soc-btn" aria-label="Pinterest"><i class="fab fa-pinterest-p"></i></a>
+        <a href="#" class="soc-btn" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Hamburger menu toggle
+    const hamburger = document.getElementById('hamburger');
+    const navLinks = document.getElementById('navLinks');
+    hamburger.addEventListener('click', () => {
+      navLinks.classList.toggle('open');
+      hamburger.classList.toggle('active');
+    });
+
+    // Wishlist toggle
+    document.querySelectorAll('.wishlist-btn').forEach(btn => {
+      btn.addEventListener('click', function(e) {
+        e.stopPropagation();
+        this.classList.toggle('liked');
+      });
+    });
+
+    // Smooth scroll
+    document.querySelectorAll('a[href^="#"]').forEach(a => {
+      a.addEventListener('click', function(e) {
+        const target = document.querySelector(this.getAttribute('href'));
+        if (target) {
+          e.preventDefault();
+          target.scrollIntoView({ behavior: 'smooth' });
+          navLinks.classList.remove('open');
+        }
+      });
+    });
+
+    // Fallback: if ALL images fail (offline), show pink gradient placeholder
+    document.querySelectorAll('img').forEach(img => {
+      img.addEventListener('error', function() {
+        this.style.display = 'none';
+        const wrap = this.parentElement;
+        wrap.style.background = 'linear-gradient(135deg, #f9e8e8 0%, #f2c4c4 100%)';
+      });
+    });
+  </script>
+</body>
+</html>
